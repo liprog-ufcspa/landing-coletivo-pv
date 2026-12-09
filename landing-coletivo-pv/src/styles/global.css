@@ -1,3 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor-marrom-cacau: #3A0F0A;
+    --cor-amarelo-dourado: #e9b53a;
+    --cor-vermelho-telha: #9E2A1E;
+    --cor-creme-baunilha: #FBF1DA;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
