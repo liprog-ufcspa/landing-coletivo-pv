@@ -1,9 +1,12 @@
+import { BrowserRouter } from "react-router-dom"
+import AppRoutes from "./Routes"
+
 function App() {
 
   return (
-    <>
-      <h1>Coletivo</h1>
-    </>
+    <BrowserRouter>
+      <AppRoutes></AppRoutes>
+    </BrowserRouter>
   )
 }
 
