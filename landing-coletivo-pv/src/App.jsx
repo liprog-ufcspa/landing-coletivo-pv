@@ -1,13 +1,17 @@
 import { BrowserRouter } from "react-router-dom"
-import AppRoutes from "./Routes"
+import AppRoutes from "./routes"
 import Header from "./components/Header/Header"
+import Footer from "./components/Footer/Footer"
 
 function App() {
 
   return (
     <BrowserRouter>
       <Header></Header>
-      <AppRoutes></AppRoutes>
+      <main>
+        <AppRoutes></AppRoutes>
+      </main>
+      <Footer></Footer>
     </BrowserRouter>
   )
 }

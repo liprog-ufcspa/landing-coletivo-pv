@@ -1,7 +1,7 @@
 import {Routes, Route} from 'react-router-dom'
-import Home from '../Pages/Home'
-import Workshops from '../Pages/Workshops'
-import Events from '../Pages/Events'
+import Home from '../pages/Home'
+import Workshops from '../pages/Workshops'
+import Events from '../pages/Events'
 
 function AppRoutes() {
     return (
