@@ -7,6 +7,8 @@
     --cor-creme-baunilha: #FBF1DA;
     --fonte-texto: 'Work Sans', sans-serif;
     --fonte-titulos: 'Fraunces', sans-serif;
+
+    scrollbar-color: var(--cor-vermelho-telha) var(--cor-creme-baunilha);
 }
 
 * {

@@ -1,0 +1,32 @@
+.workshopsHomeContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 72px 48px ;
+    background-color: var(--cor-creme-baunilha);
+}
+
+.workshopsHomeTitle {
+    color: var(--cor-marrom-cacau);
+    font-family: var(--fonte-titulos);
+    font-size: 44px;
+    font-weight: bold;
+}
+
+.workshopsHomeCardsContainer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+@media (max-width: 1250px) {
+  .workshopsHomeCardsContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .workshopsHomeCardsContainer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

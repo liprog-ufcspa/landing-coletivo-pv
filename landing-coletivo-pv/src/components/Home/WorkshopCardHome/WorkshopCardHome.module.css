@@ -3,8 +3,8 @@
     gap: 12px;
     flex-direction: column;
     border: 2px solid var(--cor-marrom-cacau);
-    max-height: 196px;
-    max-width: 378.67px;
+    min-height: 196px;
+    min-width: 200px;
     padding: 28px;
     border-radius: 20px;
 }
