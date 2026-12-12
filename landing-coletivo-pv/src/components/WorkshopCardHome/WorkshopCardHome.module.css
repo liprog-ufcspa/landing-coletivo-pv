@@ -1,0 +1,52 @@
+.cardContainer {    
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+    border: 2px solid var(--cor-marrom-cacau);
+    max-height: 196px;
+    max-width: 378.67px;
+    padding: 28px;
+    border-radius: 20px;
+}
+
+.activityInitial {
+    color: var(--cor-amarelo-dourado);
+    font-family: var(--fonte-titulos);
+    background-color: var(--cor-marrom-cacau);
+    border-radius: 999px;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.activityInitial > p {
+    font-weight: bold;
+    font-size: 26px;
+    text-align: center;
+}
+
+.activityName {
+    font-family: var(--fonte-titulos);
+    color: var(--cor-marrom-cacau);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.learnMoreLink {
+    color: var(--cor-vermelho-telha);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.learnMoreLink:hover {
+    color: var(--cor-amarelo-dourado);
+    text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .learnMoreLink {
+    transition: color 150ms ease-out;
+  }
+}
