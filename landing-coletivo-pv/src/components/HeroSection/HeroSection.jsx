@@ -5,11 +5,11 @@ function HeroSection() {
     return (
         <div className={styles.container}>
             <div className={styles.content}>
-                <h1 id={styles.heroTitle}>Por todas e <br /> todos nós.</h1>
+                <h1 className={styles.title}>Por todas e <br /> todos nós.</h1>
                 <p className={styles.text}>Unidos por democracia, justiça de gênero e <br /> climática. Combatendo a violência e a fome.</p>
                 <div className={styles.buttonContainer}>
-                    <button className={styles.heroBtn} id={styles.learnMoreBtn}>Conheça as oficinas</button>
-                    <button className={styles.heroBtn} id={styles.howToHelpBtn}>Como ajudar</button>
+                    <button className={`cta-button ${styles.learnMoreButton}`}>Conheça as oficinas</button>
+                    <button className={`cta-button ${styles.helpButton}`}>Como ajudar</button>
                 </div>
             </div>
 

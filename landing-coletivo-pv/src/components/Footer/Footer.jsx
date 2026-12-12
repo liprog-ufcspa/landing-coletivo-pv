@@ -2,7 +2,7 @@ import styles from './Footer.module.css'
 
 function Footer() {
     return (
-        <footer>
+        <footer className="stripe-top">
             <div className={styles.footerContainer}>
                 <div className={styles.titleContainer}>
                     <p className={styles.title}>Coletivo Preta Velha</p>

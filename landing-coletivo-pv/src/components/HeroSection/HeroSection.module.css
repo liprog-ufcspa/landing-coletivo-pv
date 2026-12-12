@@ -1,23 +1,24 @@
-.container {
+.container,
+.content,
+.buttonContainer {
     display: flex;
-    gap: 48px;
     flex-direction: column;
+}
+
+.container {
+    gap: 48px;
     background-color: var(--cor-amarelo-dourado);
+    color: var(--cor-marrom-cacau);
     min-height: 90vh;
-    align-items: stretch;
     padding: 72px 48px;
-    font-family: 'Work Sans', sans-serif;
 }
 
 .content {
-    display: flex;
-    flex-direction: column;
     gap: 24px;
 }
 
-#heroTitle {
-    font-family: 'Fraunces', sans-serif;
-    color: var(--cor-marrom-cacau);
+.title {
+    font-family: var(--fonte-titulos);
     font-size: clamp(2.25rem, 6vw, 7.25rem);
     line-height: 1.12;
 }
@@ -26,39 +27,23 @@
     max-inline-size: 38ch;
     font-size: clamp(1rem, 1.65vw, 2rem);
     line-height: 1.3;
-    color: var(--cor-marrom-cacau);
 }
 
 .buttonContainer {
-    display: flex;
-    flex-direction: column;
     gap: 16px;
 }
 
-.heroBtn {
-    padding: 14px 26px; 
-    border-radius: 999px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.heroBtn:focus-visible {
-  background-color: var(--cor-creme-baunilha);
-}
-
-#learnMoreBtn:not(:disabled):hover,
-#howToHelpBtn:not(:disabled):hover {
+.buttonContainer > button:not(:disabled):hover {
     background-color: var(--cor-creme-baunilha);
     color: var(--cor-marrom-cacau);
 }
 
-#learnMoreBtn {
+.learnMoreButton {
     background-color: var(--cor-marrom-cacau);
     color: var(--cor-creme-baunilha);
-    border: none;
 }
 
-#howToHelpBtn {
+.helpButton {
     background-color: var(--cor-amarelo-dourado);
     color: var(--cor-marrom-cacau);
     border: 2px solid var(--cor-marrom-cacau);
@@ -88,10 +73,4 @@
     .buttonContainer {
         flex-direction: row;
     }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  #learnMoreBtn, #howToHelpBtn {
-    transition: background-color 150ms ease-out;
-  }
 }
