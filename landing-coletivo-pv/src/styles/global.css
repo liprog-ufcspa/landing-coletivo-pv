@@ -51,6 +51,10 @@ main {
     cursor: pointer;
 }
 
+a {
+    text-decoration: none;
+}
+
 @media (prefers-reduced-motion: no-preference) {
     .cta-button {
         transition: background-color 150ms ease-out;
