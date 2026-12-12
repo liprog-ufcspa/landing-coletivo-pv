@@ -7,15 +7,13 @@ import WorkshopCardHome from './components/WorkshopCardHome/WorkshopCardHome'
 function App() {
 
   return (
-    // <BrowserRouter>
-    //   <Header></Header>
-    //   <main>
-    //     <AppRoutes></AppRoutes>
-    //   </main>
-    //   <Footer></Footer>
-    // </BrowserRouter>
-
-    <WorkshopCardHome activityName="Teste" />
+    <BrowserRouter>
+      <Header></Header>
+      <main>
+        <AppRoutes></AppRoutes>
+      </main>
+      <Footer></Footer>
+    </BrowserRouter>
   )
 }
 
