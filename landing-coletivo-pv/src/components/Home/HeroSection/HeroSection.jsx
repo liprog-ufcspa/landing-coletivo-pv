@@ -1,6 +1,6 @@
 import styles from './HeroSection.module.css'
 import { Link } from "react-router-dom";
-import comunidade from '../../assets/foto_comunidade.webp'
+import comunidade from '../../../assets/foto_comunidade.webp'
 
 function HeroSection() {
     return (
