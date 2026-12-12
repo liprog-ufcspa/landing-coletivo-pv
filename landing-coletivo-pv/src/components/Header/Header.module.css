@@ -2,37 +2,23 @@
   container-type: inline-size;
 }
 
-.header::after {
-  content: "";
-  display: block;
-  height: 14px;
-  background: repeating-linear-gradient(
-    to right,
-    var(--cor-amarelo-dourado) 0 24px,
-    var(--cor-marrom-cacau) 24px 48px
-  );
-}
-
 .nav {
   padding: 16px 40px;
   display: flex;
-  flex-direction: row;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
   background-color: var(--cor-marrom-cacau);
+  color: var(--cor-creme-baunilha);
 }
 
 .brand {
   display: flex;
-  flex-direction: row;
   align-items: center;
   gap: 14px;
 }
 
 .brand p {
-  color: var(--cor-creme-baunilha);
-  font-family: "Work Sans", sans-serif;
   font-weight: bold;
 }
 
@@ -46,30 +32,22 @@
   gap: 28px;
 }
 
-.links > * {
-  font-family: "Work Sans", sans-serif;
+.links a {
+  color: inherit;
+  font-size: 18px;
   text-decoration: none;
 }
 
-.links a {
-  color: var(--cor-creme-baunilha);
-  font-size: 18px;
-}
-
-.links button {
+.helpButton {
   background-color: var(--cor-amarelo-dourado);
-  border: none;
-  border-radius: 999px;
-  padding: 14px 26px;
-  font-weight: bold;
-  cursor: pointer;
+  font-family: inherit;
 }
 
 .links a:focus-visible {
   color: var(--cor-amarelo-dourado);
 }
 
-.links button:focus-visible {
+.helpButton:focus-visible {
   background-color: var(--cor-creme-baunilha);
 }
 
@@ -89,7 +67,7 @@
     border: 1px solid currentColor;
     border-radius: 8px;
     background: transparent;
-    color: var(--cor-creme-baunilha);
+    color: inherit;
     font-size: 24px;
     cursor: pointer;
   }
@@ -142,7 +120,7 @@
     min-height: 44px;
   }
 
-  .links button {
+  .helpButton {
     align-self: flex-start;
   }
 }
@@ -152,7 +130,7 @@
     color: var(--cor-amarelo-dourado);
   }
 
-  .links button:not(:disabled):hover {
+  .helpButton:not(:disabled):hover {
     background-color: var(--cor-creme-baunilha);
   }
 }
@@ -160,9 +138,5 @@
 @media (prefers-reduced-motion: no-preference) {
   .links a {
     transition: color 150ms ease-out;
-  }
-
-  .links button {
-    transition: background-color 150ms ease-out;
   }
 }

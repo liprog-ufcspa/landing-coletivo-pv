@@ -7,7 +7,7 @@ function Header() {
   const [isMenuOpened, setIsMenuOpened] = useState(false);
 
   return (
-    <header className={styles.header}>
+    <header className={`${styles.header} stripe-bottom`}>
       <nav className={styles.nav}>
         <div className={styles.brand}>
           <img src={logo} alt="Coletivo Preta Velha Logo" />
@@ -36,7 +36,9 @@ function Header() {
           </Link>
 
           {/* TODO: Decidir para onde esse botão vai levar */}
-          <button onClick={() => setIsMenuOpened(false)}>Como ajudar</button>
+          <button className={`cta-button ${styles.helpButton}`} onClick={() => setIsMenuOpened(false)}>
+            Como ajudar
+          </button>
         </div>
       </nav>
     </header>

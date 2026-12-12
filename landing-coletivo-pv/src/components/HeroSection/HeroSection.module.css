@@ -1,0 +1,76 @@
+.container,
+.content,
+.buttonContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    gap: 48px;
+    background-color: var(--cor-amarelo-dourado);
+    color: var(--cor-marrom-cacau);
+    min-height: 90vh;
+    padding: 72px 48px;
+}
+
+.content {
+    gap: 24px;
+}
+
+.title {
+    font-family: var(--fonte-titulos);
+    font-size: clamp(2.25rem, 6vw, 7.25rem);
+    line-height: 1.12;
+}
+
+.text {
+    max-inline-size: 38ch;
+    font-size: clamp(1rem, 1.65vw, 2rem);
+    line-height: 1.3;
+}
+
+.buttonContainer {
+    gap: 16px;
+}
+
+.buttonContainer > button:not(:disabled):hover {
+    background-color: var(--cor-creme-baunilha);
+    color: var(--cor-marrom-cacau);
+}
+
+.learnMoreButton {
+    background-color: var(--cor-marrom-cacau);
+    color: var(--cor-creme-baunilha);
+}
+
+.helpButton {
+    background-color: var(--cor-amarelo-dourado);
+    color: var(--cor-marrom-cacau);
+    border: 2px solid var(--cor-marrom-cacau);
+}
+
+.communityImage {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.57;
+    object-fit: cover;
+    border-radius: 24px;
+    border: 4px solid var(--cor-vermelho-telha);
+}
+
+@media (min-width: 54rem) {
+    .container {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .content,
+    .communityImage {
+        flex: 1 1 0;
+        min-width: 0;
+    }
+
+    .buttonContainer {
+        flex-direction: row;
+    }
+}
