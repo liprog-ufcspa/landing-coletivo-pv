@@ -57,8 +57,15 @@ a {
     text-decoration: none;
 }
 
+@media (hover: hover) {
+    :is(button, .cta-button):not(:disabled):hover {
+        background-color: var(--cor-creme-baunilha);
+        color: var(--cor-marrom-cacau);
+    }
+}
+
 @media (prefers-reduced-motion: no-preference) {
-    .cta-button {
-        transition: background-color 150ms ease-out;
+    :is(button, .cta-button) {
+        transition: background-color 150ms ease-out, color 150ms ease-out;
     }
 }

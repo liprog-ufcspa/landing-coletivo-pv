@@ -1,0 +1,28 @@
+.eventsHomeContainer {
+    background-color: var(--cor-vermelho-telha);
+    display: flex;
+    padding: 72px 48px;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.eventsHomeTitle {
+    font-size: 44px;
+    font-family: var(--fonte-titulos);
+    font-weight: bold;
+    color: var(--cor-amarelo-dourado);
+}
+
+.eventsCardContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.seeEventsButton {
+    background-color: var(--cor-amarelo-dourado);
+    color: var(--cor-marrom-cacau);
+    width: 217px;
+    height: 47px;
+}
+
