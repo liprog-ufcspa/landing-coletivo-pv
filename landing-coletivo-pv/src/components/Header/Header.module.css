@@ -22,6 +22,16 @@
   font-weight: bold;
 }
 
+.pvLogo {
+  background-color: var(--cor-amarelo-dourado);
+  text-align: center;
+  padding: 12px 10px;
+  font-family: var(--fonte-titulos);
+  color: var(--cor-marrom-cacau);
+  border: 2px solid var(--cor-creme-baunilha);
+  border-radius: 24px;
+}
+
 .menuToggle {
   display: none;
 }

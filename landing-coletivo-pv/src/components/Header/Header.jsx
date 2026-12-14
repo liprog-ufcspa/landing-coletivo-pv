@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import styles from "./Header.module.css";
-import logo from "../../assets/Logo_pv.png";
 import { useState } from "react";
 
 function Header() {
@@ -10,7 +9,9 @@ function Header() {
     <header className={`${styles.header} stripe-bottom`}>
       <nav className={styles.nav}>
         <div className={styles.brand}>
-          <img src={logo} alt="Coletivo Preta Velha Logo" />
+          <div className={styles.pvLogo}>
+            <p>PV</p>
+          </div>
           <p>COLETIVO PRETA VELHA</p>
         </div>
 
