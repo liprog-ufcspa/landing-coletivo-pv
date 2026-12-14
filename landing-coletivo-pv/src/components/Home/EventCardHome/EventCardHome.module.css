@@ -1,0 +1,42 @@
+.cardEventContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.dateContent {
+    background-color: var(--cor-amarelo-dourado);
+    color: var(--cor-marrom-cacau);
+    border-radius: 14px;
+    font-weight: bold;
+    padding: 12px 18px;
+    text-align: center;
+}
+
+.dateDay {
+    font-family: var(--fonte-titulos);
+    font-size: 28px;
+}
+
+.dateMonth {
+    font-size: 14px;
+}
+
+.eventsInfoContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: var(--cor-creme-baunilha);
+}
+
+.eventName {
+    font-family: var(--fonte-titulos);
+    font-size: 28px;
+    font-weight: bold;
+
+}
+
+.eventTime {
+    font-size: 18px;
+}

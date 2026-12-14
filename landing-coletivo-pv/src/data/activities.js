@@ -8,7 +8,18 @@ export const workshops = [
   { name: 'Extensões Uni', time: 'Sábado, 9h' },
 ]
 
+// No construtor Date, janeiro tem índice 0 e dezembro tem índice 11.
 export const events = [
-  { name: 'Novembro Negro', time: '13h30', location: 'Sede do Coletivo' },
-  { name: 'Festa de Natal: cartinhas', time: '9h30 às 16h30', location: 'Sede do Coletivo' },
-]
+  {
+    name: "Novembro Negro",
+    time: "13h30",
+    location: "Sede do Coletivo",
+    date: new Date(2026, 10, 28),
+  },
+  {
+    name: "Festa de Natal: cartinhas",
+    time: "9h30 às 16h30",
+    location: "Sede do Coletivo",
+    date: new Date(2026, 11, 7),
+  },
+];
