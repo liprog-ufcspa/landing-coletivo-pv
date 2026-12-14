@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import styles from "./Header.module.css";
-import logo from "../../assets/Logo_pv.png";
 import { useState } from "react";
 
 function Header() {
