@@ -10,7 +10,9 @@ function Header() {
     <header className={`${styles.header} stripe-bottom`}>
       <nav className={styles.nav}>
         <div className={styles.brand}>
-          <img src={logo} alt="Coletivo Preta Velha Logo" />
+          <div className={styles.pvLogo}>
+            <p>PV</p>
+          </div>
           <p>COLETIVO PRETA VELHA</p>
         </div>
 
