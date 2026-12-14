@@ -19,7 +19,7 @@ function EventsHome() {
           ))}
         </div>
 
-        <Link to="/eventos" className={`${styles.seeEventsButton}`}>
+        <Link to="/eventos" className={`cta-button ${styles.seeEventsButton}`}>
           Ver todos os eventos
         </Link>
       </div>

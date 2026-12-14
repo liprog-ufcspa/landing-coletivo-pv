@@ -129,10 +129,6 @@
   .links a:hover {
     color: var(--cor-amarelo-dourado);
   }
-
-  .helpButton:not(:disabled):hover {
-    background-color: var(--cor-creme-baunilha);
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

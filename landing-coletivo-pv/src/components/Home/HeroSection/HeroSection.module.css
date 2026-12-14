@@ -33,11 +33,6 @@
     gap: 16px;
 }
 
-.buttonContainer > button:not(:disabled):hover {
-    background-color: var(--cor-creme-baunilha);
-    color: var(--cor-marrom-cacau);
-}
-
 .learnMoreButton {
     background-color: var(--cor-marrom-cacau);
     color: var(--cor-creme-baunilha);

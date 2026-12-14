@@ -20,11 +20,8 @@
 }
 
 .seeEventsButton {
-    padding: 14px 26px;
     background-color: var(--cor-amarelo-dourado);
     color: var(--cor-marrom-cacau);
-    font-weight: bold;
-    border-radius: 999px;
     width: 217px;
     height: 47px;
 }
